@@ -1,0 +1,23 @@
+{
+	"name": "ESP-IDF",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"espressif.esp-idf-extension",
+				"espressif.esp-idf-web",
+				"ms-vscode.cpptools"
+			],
+			"settings": {
+				"terminal.integrated.defaultProfile.linux": "bash (2)",
+				"idf.gitPath": "/usr/bin/git"
+			}
+		}
+	},
+	"runArgs": [
+		"-v", "/dev:/dev",
+		"--privileged"
+	]
+}
